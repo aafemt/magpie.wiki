@@ -1,0 +1,1 @@
+This provider recognizes connection strings in form 'odbc://&lt;DSN name&gt;'.
