@@ -1,0 +1,1 @@
+This provider supports only URL-stype connection strings in form 'odbc://&lt;DSN name&gt;'
