@@ -1,1 +1,1 @@
-This provider supports only URL-stype connection strings in form 'odbc://&lt;DSN name&gt;'
+Th main purpose of this provider is to allow queries from Firebird server to ODBC sources using "Execute Statement on External Data Source".
