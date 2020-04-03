@@ -3,3 +3,5 @@ The main purpose of this provider is to allow queries from Firebird server to OD
 [Installation manual](Installation)
 
 [Usage instruction](Usage)
+
+[Known issues](Known-Issues)
