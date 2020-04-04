@@ -5,3 +5,5 @@ The main purpose of this provider is to allow queries from Firebird server to OD
 [Usage instruction](Usage)
 
 [Known issues](Known-Issues)
+
+[Bug reporting](Bug-reporting)
