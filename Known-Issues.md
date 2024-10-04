@@ -1,2 +1,2 @@
-1. Driver-specific datatypes are not (and hardly will be) supported.
+1. [Driver-specific datatypes](https://learn.microsoft.com/en-us/sql/odbc/reference/develop-app/driver-specific-data-types-descriptor-information-diagnostic) are not (and hardly will be) supported.
 2. For using of parameters in queries ODBC driver must support SQLDescribeParam() function.
