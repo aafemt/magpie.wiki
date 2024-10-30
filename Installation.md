@@ -4,7 +4,7 @@
 Providers = Engine13,Magpie,Remote,Loopback
 ```
 
-Also it is recommended to add this section into `plugins.conf` because otherwise Firebird used to ignore plugin loading errors:
+Also it is recommended to add this section into `plugins.conf` to get an explicit error in `firebird.log` if Magpie is unable to load for some reason:
 ```
 Plugin = Magpie {
     Required = true
